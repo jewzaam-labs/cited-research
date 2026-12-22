@@ -2,6 +2,10 @@
 
 Every research add or update to this repo, newest first.
 
+## 2026-12-22
+
+- Added [Dust-Donut Depth: Sky Flats vs Panel Flats vs Lights](research/flat-dust-donut-depth/)
+
 ## 2026-12-01
 
 - Added [Risk Registry Software for Development Teams in a Large Organization](research/risk-registry-software/)

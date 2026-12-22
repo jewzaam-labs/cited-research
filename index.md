@@ -891,3 +891,11 @@ the path, summary, dimensions covered, and last revision date.
 - **Dimensions:** quantitative schedule-risk tools, developer-tool-native risk tracking, enterprise GRC/PPM and open source, method evidence and counter-perspectives
 - **Last revised:** 2026-12-01
 - **Status:** Active
+
+## [Dust-Donut Depth: Sky Flats vs Panel Flats vs Lights](research/flat-dust-donut-depth/README.md)
+
+- **Path:** [research/flat-dust-donut-depth/](research/flat-dust-donut-depth/)
+- **Summary:** Why a flat's dust donuts can be deeper than in the lights it corrects, and whether flat source or flat level explains it. Not settled: four candidate mechanisms from five sources, the closest being a 2022 forum case (C11, EFW, green only) where halving the green flat exposure removed the ring. No peer-reviewed source on flat-field dust-shadow contrast was found.
+- **Dimensions:** illumination geometry and flat level, spectrum and stray light, dust and filter movement
+- **Last revised:** 2026-12-22
+- **Status:** Active
