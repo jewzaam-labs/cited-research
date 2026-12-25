@@ -1,5 +1,4 @@
 """Persist fetched source content to the cited-research data dir for the audit phase."""
-import os
 from pathlib import Path
 
 DATA_DIR = Path.home() / ".local" / "share" / "cited-research-data" / "video-game-design-fundamentals"
